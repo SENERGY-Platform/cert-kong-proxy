@@ -4,8 +4,8 @@ github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc h1:58s5YzGPNAP7+
 github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc/go.mod h1:DMNF6Kxv+EcuUvVuNkvC3f+BjEEmc/Fn9aU+qiD8zpU=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
-github.com/SENERGY-Platform/cert-certificate-authority v0.0.19 h1:3t/Kk1yQga1tl7rPm/MuiFhOStTjQQtA5a0tGXMnR00=
-github.com/SENERGY-Platform/cert-certificate-authority v0.0.19/go.mod h1:g8/FP73plo+YnuzpyWyQryi70686iNJbD+ASTFKsS2s=
+github.com/SENERGY-Platform/cert-certificate-authority v0.0.23 h1:X/zJOmck+LM6+nbVxfAThmPAyXHOm7reHp9FQqmx0u0=
+github.com/SENERGY-Platform/cert-certificate-authority v0.0.23/go.mod h1:g8/FP73plo+YnuzpyWyQryi70686iNJbD+ASTFKsS2s=
 github.com/SENERGY-Platform/go-env-loader v0.5.4 h1:VeiivmJFgMJQKfq9YE7Ek8FvzBM3U0VzRKULwMNtRjM=
 github.com/SENERGY-Platform/go-env-loader v0.5.4/go.mod h1:uCGqS3QTCcNtI6fPeV7KpLUuB3V9+JCJ78i1wmkJaC8=
 github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2 h1:E7NCS1SLDD2K3cTN1QEVmZdML/apgILSqleRYVPMsBI=
