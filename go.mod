@@ -3,12 +3,12 @@ module github.com/SENERGY-Platform/cert-kong-proxy
 go 1.27.3
 
 require (
-	github.com/SENERGY-Platform/cert-certificate-authority v0.0.19
+	github.com/SENERGY-Platform/cert-certificate-authority v0.0.24
 	github.com/SENERGY-Platform/go-env-loader v0.5.4
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261209062934-3c32e11a52eb
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
