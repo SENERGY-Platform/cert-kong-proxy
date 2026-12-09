@@ -10,8 +10,8 @@ github.com/SENERGY-Platform/go-env-loader v0.5.4 h1:VeiivmJFgMJQKfq9YE7Ek8FvzBM3
 github.com/SENERGY-Platform/go-env-loader v0.5.4/go.mod h1:uCGqS3QTCcNtI6fPeV7KpLUuB3V9+JCJ78i1wmkJaC8=
 github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2 h1:E7NCS1SLDD2K3cTN1QEVmZdML/apgILSqleRYVPMsBI=
 github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2/go.mod h1:kvsSQEb3MU78D+Sepf39nTmLcIJiO4FeFwlcdYZ/PyU=
-github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c h1:96HXemZ0m3akf87CDP3xaBUGRqgD/FnTJSYkNPn93M4=
-github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c/go.mod h1:dASBk5BzLBrjcR5pG2+x6jihClnOH+BFKt5IAAgnLQo=
+github.com/SENERGY-Platform/service-commons v0.0.0-20261209062934-3c32e11a52eb h1:sa3wx5x8AWvTwCLnUg2ISMGX0XNeLU014zqsciXfmmg=
+github.com/SENERGY-Platform/service-commons v0.0.0-20261209062934-3c32e11a52eb/go.mod h1:dASBk5BzLBrjcR5pG2+x6jihClnOH+BFKt5IAAgnLQo=
 github.com/bradfitz/gomemcache v0.0.0-20260422231931-4d751bb6e37c h1:6Gpm9YYUEQx2T9zMsYolQhr6sjwwGtFitSA0pQsa7a8=
 github.com/bradfitz/gomemcache v0.0.0-20260422231931-4d751bb6e37c/go.mod h1:r5xuitiExdLAJ09PR7vBVENGvp4ZuTBeWTGtxuX3K+c=
 github.com/bytedance/gopkg v0.1.4 h1:oZnQwnX82KAIWb7033bEwtxvTqXcYMxDBaQxo5JJHWM=

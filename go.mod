@@ -6,7 +6,8 @@ require (
 	github.com/SENERGY-Platform/cert-certificate-authority v0.0.19
 	github.com/SENERGY-Platform/go-env-loader v0.5.4
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
-	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c
+	github.com/SENERGY-Platform/service-commons v0.0.0-20261209062934-3c32e11a52eb
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	golang.org/x/crypto v0.59.0
 )
 
@@ -25,7 +26,6 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/goccy/go-json v0.12.0 // indirect
 	github.com/goccy/go-yaml v1.19.2 // indirect
-	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect

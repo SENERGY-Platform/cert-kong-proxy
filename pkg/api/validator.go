@@ -36,13 +36,15 @@ type Validator struct {
 	caClient client.Client
 	config   config.Config
 	cache    *cacheLib.Cache
+	tokens   *jwt.JWTGrantTokenSource
 }
 
-func NewValidator(caClient client.Client, config config.Config, cache *cacheLib.Cache) *Validator {
+func NewValidator(caClient client.Client, config config.Config, cache *cacheLib.Cache, tokens *jwt.JWTGrantTokenSource) *Validator {
 	return &Validator{
 		caClient: caClient,
 		config:   config,
 		cache:    cache,
+		tokens:   tokens,
 	}
 }
 
@@ -85,25 +87,12 @@ func (v *Validator) validate(peerCert *x509.Certificate, w http.ResponseWriter, 
 	}
 
 	// get token
-	tokenCacheKey := getTokenCacheKey(userId)
-	var token jwt.Token
-	token, err = cacheLib.Get[jwt.Token](v.cache, tokenCacheKey, cacheLib.NoValidation)
+	token, err := v.tokens.Token(userId)
 	if err != nil {
-		// cache miss
-		log.Logger.Debug(fmt.Sprintf("Getting new token for user %s", userId))
-		var expiration time.Duration
-		token, expiration, err = jwt.ExchangeUserToken(v.config.KeycloakUrl, v.config.KeycloakClientId, v.config.KeycloakClientSecret, userId)
-		if err != nil {
-			w.WriteHeader(http.StatusBadGateway)
-			w.Write([]byte("Unable to get user token"))
-			return
-		}
-		err = v.cache.Set(tokenCacheKey, token, expiration)
-		if err != nil {
-			log.Logger.Warn(fmt.Sprintf("Unable to write to cache: %v", err))
-		}
-	} else {
-		log.Logger.Debug(fmt.Sprintf("Using cached token of user %s", userId))
+		log.Logger.Error(fmt.Sprintf("Unable to get token for user %s: %v", userId, err))
+		w.WriteHeader(http.StatusBadGateway)
+		w.Write([]byte("Unable to get user token"))
+		return
 	}
 	*req = *req.WithContext(context.WithValue(req.Context(), config.TokenContextKey, token.Token))
 	return true

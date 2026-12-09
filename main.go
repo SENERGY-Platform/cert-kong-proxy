@@ -39,6 +39,7 @@ import (
 	"github.com/SENERGY-Platform/cert-kong-proxy/pkg/api"
 	"github.com/SENERGY-Platform/cert-kong-proxy/pkg/config"
 	cacheLib "github.com/SENERGY-Platform/service-commons/pkg/cache"
+	"github.com/SENERGY-Platform/service-commons/pkg/jwt"
 )
 
 func main() {
@@ -90,7 +91,18 @@ func main() {
 	ctx, cancel := context.WithCancel(context.Background())
 	wg := &sync.WaitGroup{}
 
-	validator := api.NewValidator(caClient, configVal, cache)
+	// without KEYCLOAK_ASSERTION_KEYS the token source uses the legacy token exchange
+	assertionKeys := jwt.AssertionKeys{}
+	if configVal.KeycloakAssertionKeys != "" {
+		assertionKeys, err = jwt.LoadAssertionKeys(configVal.KeycloakAssertionKeys)
+		if err != nil {
+			log.Logger.Error(fmt.Sprintf("Unable to load KEYCLOAK_ASSERTION_KEYS: %v", err))
+			return
+		}
+	}
+	tokens := jwt.NewJWTGrantTokenSource(configVal.KeycloakUrl, configVal.KeycloakClientId, configVal.KeycloakClientSecret, assertionKeys)
+
+	validator := api.NewValidator(caClient, configVal, cache, tokens)
 
 	if configVal.ServerPortHTTPS != 0 {
 		httpshandler := api.NewHttpsHandler(proxy, validator)
