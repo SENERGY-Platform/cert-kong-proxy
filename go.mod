@@ -3,12 +3,12 @@ module github.com/SENERGY-Platform/cert-kong-proxy
 go 1.27.3
 
 require (
-	github.com/SENERGY-Platform/cert-certificate-authority v0.0.19
+	github.com/SENERGY-Platform/cert-certificate-authority v0.0.29
 	github.com/SENERGY-Platform/go-env-loader v0.5.4
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261209062934-3c32e11a52eb
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.61.0
 )
 
 require (
@@ -43,8 +43,8 @@ require (
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	golang.org/x/arch v0.33.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
